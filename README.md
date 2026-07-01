@@ -62,7 +62,7 @@ uvicorn app:app --reload
 Note: On the very first run, the server will notice it doesn't have an AI brain (.pkl files). It will automatically download the Kaggle dataset, run the training pipeline, and create the .pkl and .db files before starting the web server. This takes about 5-10 seconds.
 
 ### 4. Open the App
-Open your browser and navigate to http://127.0.0.1:8000.
+Open your browser and navigate to your local host.
 
 How the Feedback Loop Works
 
